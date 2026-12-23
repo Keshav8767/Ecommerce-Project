@@ -15,10 +15,10 @@ export const DeliveryOption = sequelize.define('DeliveryOption', {
     allowNull: false
   },
   createdAt: {
-    type: DataTypes.DATE(3)
+    type: DataTypes.DATE
   },
   updatedAt: {
-    type: DataTypes.DATE(3)
+    type: DataTypes.DATE
   },
 }, {
   defaultScope: {
