@@ -176,7 +176,6 @@
 
 .featured-scroll .products-grid {
   grid-template-columns: repeat(6, minmax(200px, 1fr));
-  flex-wrap: nowrap;
 }
 
 /* ── All products section ── */

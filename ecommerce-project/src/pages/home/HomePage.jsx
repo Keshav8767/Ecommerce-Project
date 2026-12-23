@@ -75,7 +75,7 @@ export function HomePage({ cart, loadCart }) {
                     <section className="featured-section">
                         <div className="section-header">
                             <h2 className="section-title">Featured Products</h2>
-                            <a href="/" className="view-all-link link-primary">View All →</a>
+                            <a href="/#all-products" className="view-all-link link-primary">View All →</a>
                         </div>
                         <div className="featured-scroll">
                             <ProductsGrid products={featuredProducts} loadCart={loadCart} />
@@ -84,7 +84,7 @@ export function HomePage({ cart, loadCart }) {
                 )}
 
                 {/* All Products */}
-                <section className="all-products-section">
+                <section id="all-products" className="all-products-section">
                     <div className="section-header">
                         <h2 className="section-title">All Products</h2>
                     </div>
