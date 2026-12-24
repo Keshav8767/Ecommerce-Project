@@ -32,16 +32,19 @@ export function HomePage({ cart, loadCart }) {
             <div className="home-page">
                 {/* Hero section */}
                 <section className="hero-section">
-                    <div className="hero-content">
+                    <div className="hero-content page-container">
                         <div className="hero-text">
                             <h1 className="hero-headline">Everything you love, in one place.</h1>
                             <p className="hero-subheading">
-                                Shop electronics, fashion, home essentials and more on Omnivo.
+                                Shop electronics, fashion, home essentials and more.
                             </p>
                             <a href="/" className="hero-cta button-primary">Shop Now</a>
                         </div>
-                        <div className="hero-image-placeholder">
-                            <span>[ Hero Image ]</span>
+                        <div className="hero-decorative" aria-hidden="true">
+                            <div className="hero-deco-square" style={{ opacity: 0.15 }}></div>
+                            <div className="hero-deco-square" style={{ opacity: 0.25 }}></div>
+                            <div className="hero-deco-square" style={{ opacity: 0.20 }}></div>
+                            <div className="hero-deco-square" style={{ opacity: 0.30 }}></div>
                         </div>
                     </div>
                 </section>
@@ -49,46 +52,54 @@ export function HomePage({ cart, loadCart }) {
                 {/* Trust badges */}
                 <section className="trust-badges">
                     <div className="trust-badge">
-                        <span className="trust-icon">🚚</span>
+                        <span className="trust-icon" style={{ color: '#3B1C4A' }}>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                        </span>
                         <strong className="trust-title">Free Delivery</strong>
-                        <span className="trust-subtitle">On orders over $50</span>
                     </div>
                     <div className="trust-badge">
-                        <span className="trust-icon">🔒</span>
+                        <span className="trust-icon" style={{ color: '#3B1C4A' }}>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        </span>
                         <strong className="trust-title">Secure Payments</strong>
-                        <span className="trust-subtitle">256-bit SSL encryption</span>
                     </div>
                     <div className="trust-badge">
-                        <span className="trust-icon">↩️</span>
+                        <span className="trust-icon" style={{ color: '#3B1C4A' }}>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.74"/></svg>
+                        </span>
                         <strong className="trust-title">Easy Returns</strong>
-                        <span className="trust-subtitle">30-day hassle-free returns</span>
                     </div>
                     <div className="trust-badge">
-                        <span className="trust-icon">💬</span>
+                        <span className="trust-icon" style={{ color: '#3B1C4A' }}>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                        </span>
                         <strong className="trust-title">24/7 Support</strong>
-                        <span className="trust-subtitle">We're always here for you</span>
                     </div>
                 </section>
 
                 {/* Featured Products */}
                 {featuredProducts.length > 0 && (
                     <section className="featured-section">
-                        <div className="section-header">
-                            <h2 className="section-title">Featured Products</h2>
-                            <a href="/#all-products" className="view-all-link link-primary">View All →</a>
-                        </div>
-                        <div className="featured-scroll">
-                            <ProductsGrid products={featuredProducts} loadCart={loadCart} />
+                        <div className="page-container">
+                            <div className="section-header">
+                                <h2 className="section-title">Featured Products</h2>
+                                <a href="/#all-products" className="view-all-link link-primary">View All →</a>
+                            </div>
+                            <div className="featured-scroll">
+                                <ProductsGrid products={featuredProducts} loadCart={loadCart} />
+                            </div>
                         </div>
                     </section>
                 )}
 
                 {/* All Products */}
                 <section id="all-products" className="all-products-section">
-                    <div className="section-header">
-                        <h2 className="section-title">All Products</h2>
+                    <div className="page-container">
+                        <div className="section-header">
+                            <h2 className="section-title">All Products</h2>
+                        </div>
+                        <ProductsGrid products={products} loadCart={loadCart} />
                     </div>
-                    <ProductsGrid products={products} loadCart={loadCart} />
                 </section>
             </div>
         </>
