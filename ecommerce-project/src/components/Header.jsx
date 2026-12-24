@@ -53,7 +53,7 @@ export function Header({ cart }) {
                     </div>
 
                     <div className="right-section">
-                        <NavLink className="orders-link header-link" to="/orders">
+                        <NavLink className="orders-link header-link account-link" to="/orders">
                             <span className="orders-text">My Account</span>
                         </NavLink>
 

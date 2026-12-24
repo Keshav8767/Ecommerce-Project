@@ -41,16 +41,29 @@ export function HomePage({ cart, loadCart }) {
                             <a href="/" className="hero-cta button-primary">Shop Now</a>
                         </div>
                         <div className="hero-decorative" aria-hidden="true">
-                            <div className="hero-deco-square" style={{ opacity: 0.15 }}></div>
-                            <div className="hero-deco-square" style={{ opacity: 0.25 }}></div>
-                            <div className="hero-deco-square" style={{ opacity: 0.20 }}></div>
-                            <div className="hero-deco-square" style={{ opacity: 0.30 }}></div>
+                            <a href="/?search=electronics" className="hero-category-card">
+                                <img src="/images/products/intermediate-composite-basketball.jpg" alt="Electronics" className="hero-category-image" />
+                                <span className="hero-category-label">Electronics</span>
+                            </a>
+                            <a href="/?search=fashion" className="hero-category-card">
+                                <img src="/images/products/adults-plain-cotton-tshirt-2-pack-teal.jpg" alt="Fashion" className="hero-category-image" />
+                                <span className="hero-category-label">Fashion</span>
+                            </a>
+                            <a href="/?search=home" className="hero-category-card">
+                                <img src="/images/products/elegant-white-dinner-plate-set.jpg" alt="Home & Kitchen" className="hero-category-image" />
+                                <span className="hero-category-label">Home & Kitchen</span>
+                            </a>
+                            <a href="/?search=sports" className="hero-category-card">
+                                <img src="/images/products/athletic-skateboard-shoes-gray.jpg" alt="Sports & Fitness" className="hero-category-image" />
+                                <span className="hero-category-label">Sports & Fitness</span>
+                            </a>
                         </div>
                     </div>
                 </section>
 
                 {/* Trust badges */}
                 <section className="trust-badges">
+                    <div className="page-container trust-badges-inner">
                     <div className="trust-badge">
                         <span className="trust-icon" style={{ color: '#3B1C4A' }}>
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
@@ -74,6 +87,7 @@ export function HomePage({ cart, loadCart }) {
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
                         </span>
                         <strong className="trust-title">24/7 Support</strong>
+                    </div>
                     </div>
                 </section>
 
