@@ -171,8 +171,9 @@
 
 /* ── Navigation bar ── */
 .header-navbar {
-  background-color: #FBF7F0;
-  border-top: 1px solid #e8e0d8;
+  background-color: #FFFFFF;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
   height: 38px;
   overflow: hidden;
 }
