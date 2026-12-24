@@ -25,7 +25,7 @@ describe('HomePage component', () => {
                                 stars: 4.5,
                                 count: 87
                             },
-                            priceCents: 1090,
+                            priceCents: 90000,  // ₹900 in paise
                             keywords: ["socks", "sports", "apparel"]
                         },
                         {
@@ -36,7 +36,7 @@ describe('HomePage component', () => {
                                 stars: 4,
                                 count: 127
                             },
-                            priceCents: 2095,
+                            priceCents: 165000,  // ₹1,650 in paise
                             keywords: ["sports", "basketballs"]
                         }
                     ]
@@ -54,7 +54,8 @@ describe('HomePage component', () => {
 
         const productContainers = await screen.findAllByTestId('product-container');
 
-        expect(productContainers.length).toBe(2);
+        // Products appear twice: once in Featured Products and once in All Products
+        expect(productContainers.length).toBe(4);
 
         expect(
             within(productContainers[0])

@@ -7,7 +7,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 87
     },
-    "priceCents": 1090,
+    "priceCents": 90000,
     "keywords": ["socks", "sports", "apparel"]
   },
   {
@@ -18,7 +18,7 @@ export const defaultProducts = [
       "stars": 4,
       "count": 127
     },
-    "priceCents": 2095,
+    "priceCents": 165000,
     "keywords": ["sports", "basketballs"]
   },
   {
@@ -29,7 +29,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 56
     },
-    "priceCents": 799,
+    "priceCents": 65000,
     "keywords": ["tshirts", "apparel", "mens"]
   },
   {
@@ -40,7 +40,7 @@ export const defaultProducts = [
       "stars": 5,
       "count": 2197
     },
-    "priceCents": 1899,
+    "priceCents": 150000,
     "keywords": ["toaster", "kitchen", "appliances"]
   },
   {
@@ -51,7 +51,7 @@ export const defaultProducts = [
       "stars": 4,
       "count": 37
     },
-    "priceCents": 2067,
+    "priceCents": 165000,
     "keywords": ["plates", "kitchen", "dining"]
   },
   {
@@ -62,7 +62,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 175
     },
-    "priceCents": 3499,
+    "priceCents": 280000,
     "keywords": ["kitchen", "cookware"]
   },
   {
@@ -73,7 +73,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 317
     },
-    "priceCents": 2400,
+    "priceCents": 195000,
     "keywords": ["sweaters", "apparel"]
   },
   {
@@ -84,7 +84,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 144
     },
-    "priceCents": 3599,
+    "priceCents": 290000,
     "keywords": ["bathroom", "washroom", "restroom", "towels", "bath towels"]
   },
   {
@@ -95,7 +95,7 @@ export const defaultProducts = [
       "stars": 4,
       "count": 99
     },
-    "priceCents": 2374,
+    "priceCents": 190000,
     "keywords": ["kleenex", "tissues", "kitchen", "napkins"]
   },
   {
@@ -106,7 +106,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 235
     },
-    "priceCents": 2970,
+    "priceCents": 240000,
     "keywords": ["robe", "swimsuit", "swimming", "bathing", "apparel"]
   },
   {
@@ -117,7 +117,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 2286
     },
-    "priceCents": 5300,
+    "priceCents": 425000,
     "keywords": ["womens", "shoes", "heels", "sandals"]
   },
   {
@@ -128,7 +128,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 30
     },
-    "priceCents": 3560,
+    "priceCents": 285000,
     "keywords": ["accessories", "shades"]
   },
   {
@@ -139,7 +139,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 232
     },
-    "priceCents": 4599,
+    "priceCents": 370000,
     "keywords": ["bedroom", "curtains", "home"]
   },
   {
@@ -150,7 +150,7 @@ export const defaultProducts = [
       "stars": 4,
       "count": 160
     },
-    "priceCents": 1699,
+    "priceCents": 135000,
     "keywords": ["shorts", "apparel", "womens"]
   },
   {
@@ -161,7 +161,7 @@ export const defaultProducts = [
       "stars": 5,
       "count": 846
     },
-    "priceCents": 5074,
+    "priceCents": 405000,
     "keywords": ["water kettle", "appliances", "kitchen"]
   },
   {
@@ -172,7 +172,7 @@ export const defaultProducts = [
       "stars": 4,
       "count": 89
     },
-    "priceCents": 5390,
+    "priceCents": 430000,
     "keywords": ["shoes", "running shoes", "footwear"]
   },
   {
@@ -183,7 +183,7 @@ export const defaultProducts = [
       "stars": 4,
       "count": 215
     },
-    "priceCents": 2200,
+    "priceCents": 175000,
     "keywords": ["hats", "straw hats", "summer", "apparel"]
   },
   {
@@ -194,7 +194,7 @@ export const defaultProducts = [
       "stars": 4,
       "count": 229
     },
-    "priceCents": 4590,
+    "priceCents": 370000,
     "keywords": ["shoes", "running shoes", "footwear", "mens"]
   },
   {
@@ -205,7 +205,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 2465
     },
-    "priceCents": 3374,
+    "priceCents": 270000,
     "keywords": ["sweaters", "apparel"]
   },
   {
@@ -216,7 +216,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 119
     },
-    "priceCents": 1850,
+    "priceCents": 150000,
     "keywords": ["bathmat", "bathroom", "home"]
   },
   {
@@ -227,7 +227,7 @@ export const defaultProducts = [
       "stars": 4,
       "count": 326
     },
-    "priceCents": 2640,
+    "priceCents": 210000,
     "keywords": ["shoes", "flats", "womens", "footwear"]
   },
   {
@@ -238,7 +238,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 2556
     },
-    "priceCents": 1599,
+    "priceCents": 130000,
     "keywords": ["tshirts", "shirts", "apparel", "mens"]
   },
   {
@@ -249,7 +249,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 305
     },
-    "priceCents": 2899,
+    "priceCents": 235000,
     "keywords": ["bathroom", "cleaning"]
   },
   {
@@ -260,7 +260,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 52
     },
-    "priceCents": 6799,
+    "priceCents": 545000,
     "keywords": ["jewelry", "accessories", "womens"]
   },
   {
@@ -271,7 +271,7 @@ export const defaultProducts = [
       "stars": 4,
       "count": 456
     },
-    "priceCents": 4399,
+    "priceCents": 355000,
     "keywords": ["bedroom", "bed sheets", "sheets", "covers", "home"]
   },
   {
@@ -282,7 +282,7 @@ export const defaultProducts = [
       "stars": 5,
       "count": 83
     },
-    "priceCents": 1950,
+    "priceCents": 155000,
     "keywords": ["hats", "winter hats", "beanies", "apparel", "womens"]
   },
   {
@@ -293,7 +293,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 9017
     },
-    "priceCents": 2290,
+    "priceCents": 185000,
     "keywords": ["pants", "apparel", "mens"]
   },
   {
@@ -304,7 +304,7 @@ export const defaultProducts = [
       "stars": 3.5,
       "count": 42
     },
-    "priceCents": 3690,
+    "priceCents": 295000,
     "keywords": ["sunglasses", "glasses", "accessories", "shades"]
   },
   {
@@ -315,7 +315,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 562
     },
-    "priceCents": 2499,
+    "priceCents": 200000,
     "keywords": ["footwear", "men", "sneakers"]
   },
   {
@@ -326,7 +326,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 511
     },
-    "priceCents": 6797,
+    "priceCents": 545000,
     "keywords": ["cooking set", "kitchen"]
   },
   {
@@ -337,7 +337,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 130
     },
-    "priceCents": 2549,
+    "priceCents": 205000,
     "keywords": ["bathroom", "washroom", "mirrors", "home"]
   },
   {
@@ -348,7 +348,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 248
     },
-    "priceCents": 3400,
+    "priceCents": 275000,
     "keywords": ["pants", "apparel", "womens"]
   },
   {
@@ -359,7 +359,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 117
     },
-    "priceCents": 3467,
+    "priceCents": 280000,
     "keywords": ["accessories", "womens"]
   },
   {
@@ -370,7 +370,7 @@ export const defaultProducts = [
       "stars": 4,
       "count": 126
     },
-    "priceCents": 2899,
+    "priceCents": 235000,
     "keywords": ["food containers", "kitchen"]
   },
   {
@@ -381,7 +381,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 1211
     },
-    "priceCents": 8250,
+    "priceCents": 665000,
     "keywords": ["espresso makers", "kitchen", "appliances"]
   },
   {
@@ -392,7 +392,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 363
     },
-    "priceCents": 3099,
+    "priceCents": 250000,
     "keywords": ["bedroom", "home", "curtains"]
   },
   {
@@ -403,7 +403,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 93
     },
-    "priceCents": 2990,
+    "priceCents": 240000,
     "keywords": ["bathroom", "home", "towels"]
   },
   {
@@ -414,7 +414,7 @@ export const defaultProducts = [
       "stars": 4,
       "count": 89
     },
-    "priceCents": 3390,
+    "priceCents": 275000,
     "keywords": ["shoes", "running shoes", "footwear"]
   },
   {
@@ -425,7 +425,7 @@ export const defaultProducts = [
       "stars": 4,
       "count": 3
     },
-    "priceCents": 10747,
+    "priceCents": 865000,
     "keywords": ["food blenders", "kitchen", "appliances"]
   },
   {
@@ -436,7 +436,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 3157
     },
-    "priceCents": 3800,
+    "priceCents": 305000,
     "keywords": ["sweaters", "hoodies", "apparel", "mens"]
   },
   {
@@ -447,7 +447,7 @@ export const defaultProducts = [
       "stars": 5,
       "count": 679
     },
-    "priceCents": 3899,
+    "priceCents": 315000,
     "keywords": ["bowls set", "kitchen"]
   },
   {
@@ -458,7 +458,7 @@ export const defaultProducts = [
       "stars": 4.5,
       "count": 1045
     },
-    "priceCents": 1899,
+    "priceCents": 150000,
     "keywords": ["kitchen", "kitchen towels", "tissues"]
   }
 ];

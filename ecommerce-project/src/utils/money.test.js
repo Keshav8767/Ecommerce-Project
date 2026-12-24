@@ -2,16 +2,19 @@ import { it, expect, describe } from 'vitest';
 import { formatMoney } from './money';
 
 describe('formatMoney', () => {
-    it('formats 1999 cents as $19.99', () => {
-        expect(formatMoney(1999)).toBe('$19.99');
+    it('formats 199900 paise as ₹1,999', () => {
+        expect(formatMoney(199900)).toBe('₹1,999');
     });
 
-    it('displays 2 decimal', () => {
-        expect(formatMoney(2000)).toBe('$20.00');
-        expect(formatMoney(100)).toBe('$1.00');
+    it('formats 200000 paise as ₹2,000', () => {
+        expect(formatMoney(200000)).toBe('₹2,000');
     });
 
-    it('Check for zero', () => {
-        expect(formatMoney(0)).toBe('$0.00');
+    it('formats 10000 paise as ₹100', () => {
+        expect(formatMoney(10000)).toBe('₹100');
+    });
+
+    it('handles zero', () => {
+        expect(formatMoney(0)).toBe('₹0');
     });
 });

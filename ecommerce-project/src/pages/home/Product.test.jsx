@@ -19,7 +19,7 @@ describe('Product component', () => {
                 stars: 4.5,
                 count: 87
             },
-            priceCents: 1090,
+            priceCents: 90000,  // ₹900 in paise
             keywords: ["socks", "sports", "apparel"]
         };
 
@@ -34,7 +34,7 @@ describe('Product component', () => {
         ).toBeInTheDocument();
 
         expect(
-            screen.getByText('$10.90')
+            screen.getByText('₹900')
         ).toBeInTheDocument();
 
         expect(

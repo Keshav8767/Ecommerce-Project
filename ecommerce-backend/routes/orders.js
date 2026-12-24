@@ -57,7 +57,7 @@ router.post('/', async (req, res) => {
     };
   }));
 
-  totalCostCents = Math.round(totalCostCents * 1.1);
+  totalCostCents = Math.round(totalCostCents * 1.18);  // Add 18% GST
 
   const order = await Order.create({
     orderTimeMs: Date.now(),

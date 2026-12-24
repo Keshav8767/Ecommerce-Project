@@ -3,17 +3,19 @@
   padding-left: 30px;
   padding-right: 30px;
 
-  margin-top: 140px;
+  margin-top: 102px;
   margin-bottom: 100px;
 
   margin-left: auto;
   margin-right: auto;
+  background-color: #FFFFFF;
 }
 
 .checkout-page .page-title {
   font-weight: 700;
   font-size: 22px;
   margin-bottom: 18px;
+  color: #3B1C4A;
 }
 
 .checkout-page .checkout-grid {
@@ -35,9 +37,10 @@
 
 .checkout-page .cart-item-container,
 .checkout-page .payment-summary {
-  border: 1px solid rgb(222, 222, 222);
+  border: 1px solid #e5e7eb;
   border-radius: 4px;
   padding: 18px;
+  background-color: #FFFFFF;
 }
 
 .checkout-page .cart-item-container {
@@ -56,7 +59,7 @@
 }
 
 .checkout-page .delivery-date {
-  color: rgb(25, 135, 84);
+  color: #3B1C4A;
   font-weight: 700;
   font-size: 19px;
   margin-top: 5px;
@@ -86,12 +89,13 @@
 .checkout-page .product-name {
   font-weight: 700;
   margin-bottom: 8px;
+  color: #221B26;
 }
 
 .checkout-page .product-price {
-
   font-weight: 700;
   margin-bottom: 5px;
+  color: #221B26;
 }
 
 .checkout-page .product-quantity .link-primary {
@@ -107,6 +111,7 @@
 .checkout-page .delivery-options-title {
   font-weight: 700;
   margin-bottom: 10px;
+  color: #221B26;
 }
 
 .checkout-page .delivery-option {
@@ -122,9 +127,9 @@
 }
 
 .checkout-page .delivery-option-date {
-
   font-weight: 500;
   margin-bottom: 3px;
+  color: #221B26;
 }
 
 .checkout-page .delivery-option-price {
@@ -136,6 +141,7 @@
   font-weight: 700;
   font-size: 18px;
   margin-bottom: 12px;
+  color: #3B1C4A;
 }
 
 .checkout-page .payment-summary-row {
@@ -151,7 +157,7 @@
 }
 
 .checkout-page .subtotal-row .payment-summary-money {
-  border-top: 1px solid rgb(222, 222, 222);
+  border-top: 1px solid #e5e7eb;
 }
 
 .checkout-page .subtotal-row div {
@@ -159,11 +165,11 @@
 }
 
 .checkout-page .total-row {
-  color: rgb(25, 135, 84);
+  color: #3B1C4A;
   font-weight: 700;
   font-size: 18px;
 
-  border-top: 1px solid rgb(222, 222, 222);
+  border-top: 1px solid #e5e7eb;
   padding-top: 18px;
 }
 

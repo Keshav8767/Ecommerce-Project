@@ -41,7 +41,7 @@ export function PaymentSummary({ paymentSummary, loadCart }) {
                     </div>
 
                     <div className="payment-summary-row">
-                        <div>Estimated tax (10%):</div>
+                        <div>Estimated tax (18%):</div>
                         <div className="payment-summary-money">
                             {formatMoney(paymentSummary.taxCents)}
                         </div>
