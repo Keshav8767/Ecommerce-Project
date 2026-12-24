@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { NavLink, useNavigate, useSearchParams } from 'react-router';
+import { NavLink, useNavigate, useSearchParams, Link } from 'react-router';
+import { useAuth } from '../contexts/AuthContext';
 import CartIcon from '../assets/images/icons/cart-icon.png';
 import OmnivoLogo from '../assets/images/icons/Omnivo-logo.svg';
 import './Header.css';
@@ -7,6 +8,8 @@ import './Header.css';
 export function Header({ cart }) {
     const navigate = useNavigate();
     const [searchParams] = useSearchParams();
+    const { user, signOut } = useAuth();
+    const [showUserMenu, setShowUserMenu] = useState(false);
 
     const searchText = searchParams.get('search');
 
@@ -18,6 +21,12 @@ export function Header({ cart }) {
 
     const searchProducts = () => {
         navigate(`/?search=${search}`);
+    };
+
+    const handleLogout = async () => {
+        await signOut();
+        setShowUserMenu(false);
+        navigate('/');
     };
 
     let totalQuantity = 0;
@@ -53,13 +62,60 @@ export function Header({ cart }) {
                     </div>
 
                     <div className="right-section">
-                        <NavLink className="orders-link header-link account-link" to="/orders">
-                            <span className="orders-text">My Account</span>
-                        </NavLink>
-
-                        <NavLink className="orders-link header-link" to="/orders">
-                            <span className="orders-text">Orders</span>
-                        </NavLink>
+                        {user ? (
+                            <>
+                                <div className="user-menu-container">
+                                    <button 
+                                        className="user-button header-link"
+                                        onClick={() => setShowUserMenu(!showUserMenu)}
+                                        aria-expanded={showUserMenu}
+                                        aria-haspopup="true"
+                                    >
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                            <circle cx="12" cy="7" r="4"/>
+                                        </svg>
+                                        <span className="user-name">{user.user_metadata?.name || 'Account'}</span>
+                                        <svg className={`dropdown-arrow ${showUserMenu ? 'open' : ''}`} xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                                            <polyline points="6 9 12 15 18 9"/>
+                                        </svg>
+                                    </button>
+                                    
+                                    {showUserMenu && (
+                                        <div className="user-dropdown">
+                                            <div className="user-dropdown-header">
+                                                <div className="user-email">{user.email}</div>
+                                            </div>
+                                            <NavLink to="/orders" className="dropdown-link" onClick={() => setShowUserMenu(false)}>
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                                                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                                    <line x1="3" y1="6" x2="21" y2="6"/>
+                                                    <path d="M16 10a4 4 0 0 1-8 0"/>
+                                                </svg>
+                                                My Orders
+                                            </NavLink>
+                                            <button className="dropdown-link logout-link" onClick={handleLogout}>
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                                                    <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+                                                    <polyline points="16 17 21 12 16 7"/>
+                                                    <line x1="21" y1="12" x2="9" y2="12"/>
+                                                </svg>
+                                                Logout
+                                            </button>
+                                        </div>
+                                    )}
+                                </div>
+                            </>
+                        ) : (
+                            <>
+                                <Link to="/login" className="header-link auth-link">
+                                    <span>Login</span>
+                                </Link>
+                                <Link to="/signup" className="header-link auth-link signup-link">
+                                    <span>Sign Up</span>
+                                </Link>
+                            </>
+                        )}
 
                         <NavLink className="cart-link header-link" to="/checkout">
                             <img className="cart-icon" src={CartIcon} alt="Cart" />
