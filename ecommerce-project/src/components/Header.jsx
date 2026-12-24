@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { NavLink, useNavigate, useSearchParams } from 'react-router';
 import CartIcon from '../assets/images/icons/cart-icon.png';
-import OmnivoLogo from '../assets/images/icons/Omnivo-logo.png';
+import OmnivoLogo from '../assets/images/icons/Omnivo-logo.svg';
 import './Header.css';
 
 export function Header({ cart }) {

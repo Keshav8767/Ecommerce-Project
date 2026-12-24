@@ -40,10 +40,14 @@
   display: inline-flex;
   align-items: center;
   text-decoration: none;
+  line-height: 0;
 }
 
 .header-inner .logo {
+  display: block;
   height: 40px;
+  width: auto;
+  max-width: 140px;
   object-fit: contain;
   background: none;
   border: none;

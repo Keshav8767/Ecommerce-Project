@@ -1,9 +1,10 @@
 import axios from 'axios';
 import { useEffect, useState } from 'react';
-import { useSearchParams } from 'react-router';
+import { useSearchParams, Link } from 'react-router';
 import { Header } from '../../components/Header';
 import './HomePage.css';
 import { ProductsGrid } from './ProductsGrid';
+import Hero from './Hero';
 
 export function HomePage({ cart, loadCart }) {
     const [products, setProducts] = useState([]);
@@ -31,35 +32,7 @@ export function HomePage({ cart, loadCart }) {
 
             <div className="home-page">
                 {/* Hero section */}
-                <section className="hero-section">
-                    <div className="hero-content page-container">
-                        <div className="hero-text">
-                            <h1 className="hero-headline">Everything you love, in one place.</h1>
-                            <p className="hero-subheading">
-                                Shop electronics, fashion, home essentials and more.
-                            </p>
-                            <a href="/" className="hero-cta button-primary">Shop Now</a>
-                        </div>
-                        <div className="hero-decorative" aria-hidden="true">
-                            <a href="/?search=electronics" className="hero-category-card">
-                                <img src="/images/products/intermediate-composite-basketball.jpg" alt="Electronics" className="hero-category-image" />
-                                <span className="hero-category-label">Electronics</span>
-                            </a>
-                            <a href="/?search=fashion" className="hero-category-card">
-                                <img src="/images/products/adults-plain-cotton-tshirt-2-pack-teal.jpg" alt="Fashion" className="hero-category-image" />
-                                <span className="hero-category-label">Fashion</span>
-                            </a>
-                            <a href="/?search=home" className="hero-category-card">
-                                <img src="/images/products/elegant-white-dinner-plate-set.jpg" alt="Home & Kitchen" className="hero-category-image" />
-                                <span className="hero-category-label">Home & Kitchen</span>
-                            </a>
-                            <a href="/?search=sports" className="hero-category-card">
-                                <img src="/images/products/athletic-skateboard-shoes-gray.jpg" alt="Sports & Fitness" className="hero-category-image" />
-                                <span className="hero-category-label">Sports & Fitness</span>
-                            </a>
-                        </div>
-                    </div>
-                </section>
+                <Hero />
 
                 {/* Trust badges */}
                 <section className="trust-badges">

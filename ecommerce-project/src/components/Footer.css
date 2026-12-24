@@ -1,0 +1,317 @@
+/* ── Footer wrapper ── */
+.footer {
+  background-color: #3B1C4A;
+  color: #FBF7F0;
+  margin-top: 40px;
+  position: relative;
+}
+
+/* ── Back to top curve (signature element) ── */
+.footer-top-curve {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 38px;
+  background-color: #3B1C4A;
+  border: 2px solid #FFA62B;
+  border-bottom: none;
+  border-radius: 60px 60px 0 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 5px;
+  z-index: 10;
+}
+
+.back-to-top-button {
+  background: none;
+  border: none;
+  color: #FFA62B;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 5px 10px;
+  transition: color 0.2s;
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.back-to-top-button:hover {
+  color: #FFB84D;
+}
+
+.back-to-top-button:focus-visible {
+  outline: 2px solid #FFA62B;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ── Main footer content ── */
+.footer-content {
+  position: relative;
+  padding: 28px 0 16px;
+  overflow: hidden;
+}
+
+.footer-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+  gap: 24px;
+  position: relative;
+  z-index: 2;
+}
+
+/* ── Brand column ── */
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.footer-logo {
+  height: 32px;
+  width: auto;
+  object-fit: contain;
+  align-self: flex-start;
+}
+
+.footer-tagline {
+  color: #FBF7F0;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0;
+  opacity: 0.9;
+  max-width: 200px;
+}
+
+/* ── Footer columns ── */
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-heading {
+  font-size: 14px;
+  font-weight: 700;
+  color: #FFA62B;
+  margin: 0;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.footer-links li {
+  line-height: 1.5;
+}
+
+.footer-links a {
+  color: #FBF7F0;
+  text-decoration: none;
+  font-size: 12px;
+  display: inline-block;
+  min-height: 28px;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s, text-decoration 0.2s;
+}
+
+.footer-links a:hover {
+  color: #FFA62B;
+  text-decoration: underline;
+  text-decoration-color: #FFA62B;
+  text-underline-offset: 4px;
+}
+
+.footer-links a:focus-visible {
+  outline: 2px solid #FFA62B;
+  outline-offset: 2px;
+  border-radius: 2px;
+  color: #FFA62B;
+}
+
+/* Placeholder for non-existent pages */
+.footer-link-placeholder {
+  color: #FBF7F0;
+  opacity: 0.5;
+  font-size: 12px;
+  display: inline-block;
+  min-height: 28px;
+  display: flex;
+  align-items: center;
+  cursor: not-allowed;
+}
+
+/* ── Decorative wordmark ── */
+.footer-wordmark {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 80px;
+  font-weight: 900;
+  color: #FBF7F0;
+  opacity: 0.03;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+  line-height: 1;
+}
+
+/* ── Bottom bar ── */
+.footer-bottom {
+  background-color: #2D1438;
+  padding: 12px 0;
+  border-top: 1px solid rgba(251, 247, 240, 0.1);
+}
+
+.footer-copyright {
+  margin: 0;
+  font-size: 12px;
+  color: #FBF7F0;
+  opacity: 0.8;
+  text-align: center;
+}
+
+/* ── Tablet layout (2 columns) ── */
+@media (max-width: 1024px) {
+  .footer-inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-wordmark {
+    font-size: 60px;
+  }
+}
+
+/* ── Mobile layout (1 column with accordions) ── */
+@media (max-width: 768px) {
+  .footer {
+    margin-top: 35px;
+  }
+
+  .footer-top-curve {
+    width: 110px;
+    height: 36px;
+    top: -28px;
+  }
+
+  .back-to-top-button {
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+
+  .footer-content {
+    padding: 28px 0 16px;
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .footer-brand {
+    grid-column: 1;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(251, 247, 240, 0.2);
+  }
+
+  /* Mobile accordion styles */
+  .footer-column {
+    border-bottom: 1px solid rgba(251, 247, 240, 0.2);
+    padding-bottom: 10px;
+  }
+
+  .footer-heading {
+    cursor: pointer;
+    position: relative;
+    padding-right: 30px;
+    user-select: none;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+
+  .footer-heading::after {
+    content: '+';
+    position: absolute;
+    right: 0;
+    font-size: 18px;
+    font-weight: 400;
+    color: #FFA62B;
+    transition: transform 0.3s;
+  }
+
+  .footer-column.expanded .footer-heading::after {
+    content: '−';
+  }
+
+  .footer-links {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+  }
+
+  .footer-column.expanded .footer-links {
+    max-height: 500px;
+    margin-top: 6px;
+  }
+
+  .footer-wordmark {
+    font-size: 45px;
+    bottom: 6px;
+  }
+
+  .footer-bottom {
+    padding: 10px 0;
+  }
+}
+
+/* ── Extra small screens (320px min-width) ── */
+@media (max-width: 375px) {
+  .footer-inner {
+    padding: 0 16px;
+  }
+
+  .footer-top-curve {
+    width: 100px;
+    height: 34px;
+  }
+
+  .back-to-top-button {
+    font-size: 9px;
+  }
+
+  .footer-wordmark {
+    font-size: 38px;
+  }
+}
+
+/* ── Smooth scroll with reduced motion support ── */
+@media (prefers-reduced-motion: reduce) {
+  .footer-links a:hover {
+    transition: none;
+  }
+  
+  .back-to-top-button:hover {
+    transition: none;
+  }
+}
