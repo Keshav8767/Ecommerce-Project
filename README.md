@@ -1,211 +1,292 @@
-# Ecommerce Project
+# 🛒 Omnivo E-Commerce Platform
 
-A comprehensive full-stack e-commerce solution built with JavaScript technologies, featuring a robust backend and interactive frontend components for modern online retail operations.
+**Everything you love, in one place.**
 
-## 📋 Table of Contents
-
-- [Overview](#overview)
-- [Features](#features)
-- [Project Structure](#project-structure)
-- [Tech Stack](#tech-stack)
-- [Prerequisites](#prerequisites)
-- [Installation](#installation)
-- [Getting Started](#getting-started)
-- [Usage](#usage)
-- [Project Structure Details](#project-structure-details)
-- [Contributing](#contributing)
-- [License](#license)
-- [Support](#support)
-
-## 🎯 Overview
-
-This project is a full-stack e-commerce platform designed to provide a seamless shopping experience. It includes a powerful backend API for managing products, orders, and user accounts, along with an intuitive frontend for browsing and purchasing items.
-
-## ✨ Features
-
-- **Product Management**: Browse and filter products with detailed information
-- **Shopping Cart**: Add, remove, and manage items in your cart
-- **Order Processing**: Streamlined checkout and order placement
-- **Order History**: Track and view past orders
-- **Responsive Design**: Mobile-friendly interface for all devices
-- **RESTful API**: Well-documented backend API endpoints
-
-## 📁 Project Structure
-
-```
-Ecommerce-Project/
-├── ecommerce-backend/      # Backend API and server logic
-└── ecommerce-project/      # Frontend application
-```
-
-### Backend (`ecommerce-backend/`)
-Server-side application handling business logic, database operations, and API endpoints.
-
-**Key Components:**
-- Product catalog management
-- Order processing and management
-
-### Frontend (`ecommerce-project/`)
-Client-side application providing user interface and interaction.
-
-**Key Components:**
-- Shopping cart functionality
-- Checkout process
-- Responsive UI components
-
-## 🛠️ Tech Stack
-
-### Backend
-- **Runtime**: Node.js
-- **Language**: JavaScript
-
-### Frontend
-- **Language**: JavaScript
-- **Framework**: React
-- **Styling**: CSS
-- **HTTP Client**: Axios or Fetch API
-
-### Additional Tools
-- Git for version control
-- npm for package management
-
-## 📋 Prerequisites
-
-Before you begin, ensure you have the following installed:
-
-- **Node.js** (v14.0.0 or higher)
-- **npm** (v6.0.0 or higher)
-- **Git** for cloning the repository
-
-## 💻 Installation
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/Keshav8767/Ecommerce-Project.git
-cd Ecommerce-Project
-```
-
-### 2. Backend Setup
-
-```bash
-cd ecommerce-backend
-npm install
-```
-
-### 3. Frontend Setup
-
-```bash
-cd ../ecommerce-project
-npm install
-```
-
-## 🚀 Getting Started
-
-### 1. Start the Backend Server
-
-```bash
-cd ecommerce-backend
-npm run dev
-```
-
-The backend will be running on `http://localhost:5000`
-
-### 2. Start the Frontend Application
-
-In a new terminal:
-
-```bash
-cd ecommerce-project
-npm run dev
-```
-
-The frontend will be running on `http://localhost:3000`
-
-## 🌐 Live Deployment
-
-The application is currently deployed on AWS Elastic Beanstalk and can be accessed at:
-- **Live URL**: [http://ecommerce-project-react-env.eba-vtjeacdk.ap-south-1.elasticbeanstalk.com/](http://ecommerce-project-react-env.eba-vtjeacdk.ap-south-1.elasticbeanstalk.com/)
-
-## 📖 Usage
-
-### Accessing the Application
-
-1. Open your browser and navigate to `http://localhost:3000`
-2. Browse products and add items to your cart
-3. Proceed to checkout and place your order
-4. View your order history in the account section
-
-### API Endpoints (Backend)
-
-Common endpoints include:
-
-- `POST /api/auth/register` - Register a new user
-- `POST /api/auth/login` - User login
-- `GET /api/products` - Get all products
-- `GET /api/products/:id` - Get product details
-- `POST /api/cart` - Add to cart
-- `POST /api/orders` - Create new order
-- `GET /api/orders` - Get user orders
-
-## 📂 Project Structure Details
-
-### Backend Directory Structure
-```
-ecommerce-backend/
-├── models/           # Database models
-├── routes/           # API route definitions
-├── controllers/      # Business logic controllers
-├── middleware/       # Express middleware
-├── config/           # Configuration files
-├── utils/            # Utility functions
-├── .env.example      # Environment variables template
-├── package.json      # Dependencies
-└── server.js         # Entry point
-```
-
-### Frontend Directory Structure
-```
-ecommerce-project/
-├── src/
-│   ├── components/   # React components
-│   ├── pages/        # Page components
-│   ├── services/     # API service calls
-│   ├── styles/       # CSS styles
-│   ├── App.js        # Main app component
-│   └── index.js      # Entry point
-├── public/           # Static files
-├── package.json      # Dependencies
-└── .env.example      # Environment variables template
-```
-
-## 🤝 Contributing
-
-We welcome contributions! Please follow these steps:
-
-1. Fork the repository
-2. Create a new branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-Please ensure your code follows the project's code style and includes appropriate comments.
-
-## 🆘 Support
-
-If you encounter any issues or have questions:
-
-1. Check the existing issues on GitHub
-2. Create a new issue with a detailed description
-3. Include relevant error messages and screenshots
-4. Provide steps to reproduce the problem
-
-### Contact
-
-For additional support, you can reach out to [Keshav8767](https://github.com/Keshav8767)
+A full-stack e-commerce platform built for the Indian market with React, Node.js, Express, PostgreSQL (Supabase), and Supabase Auth.
 
 ---
 
-**Last Updated**: February 22, 2026
+## ✨ Features
 
-Made with ❤️ by [Keshav8767](https://github.com/Keshav8767)
+### 🔐 Authentication & Security
+- ✅ Email/Password authentication (Supabase Auth)
+- ✅ JWT token-based security
+- ✅ Protected routes (checkout, orders, tracking)
+- ✅ User-specific cart and order isolation
+- ✅ Secure payment flow ready
+
+### 🛍️ Shopping Experience
+- ✅ Product browsing and search
+- ✅ Shopping cart (add, update, remove items)
+- ✅ Multiple delivery options
+- ✅ Order placement
+- ✅ Order history and tracking
+- ✅ Responsive design (mobile, tablet, desktop)
+
+### 💰 Indian Market Ready
+- ✅ INR (₹) currency
+- ✅ 18% GST calculation
+- ✅ Indian shipping costs (₹0, ₹400, ₹800)
+- ✅ Paise-based pricing (accurate decimal handling)
+
+### 🎨 Modern UI/UX
+- ✅ Omnivo brand design (Aubergine & Saffron color scheme)
+- ✅ Animated hero section
+- ✅ Comprehensive footer with shopping bag curve
+- ✅ Trust badges
+- ✅ Product cards with ratings
+- ✅ Smooth animations
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- **React 19** - UI framework
+- **React Router 7** - Client-side routing
+- **Axios** - HTTP client
+- **Vite** - Build tool
+- **Supabase JS** - Authentication client
+- **Plain CSS** - Styling (no Tailwind/Bootstrap)
+
+### Backend
+- **Node.js** - Runtime
+- **Express** - Web framework
+- **Sequelize** - ORM
+- **PostgreSQL** - Database (Supabase)
+- **Supabase Auth** - JWT verification
+- **CORS** - Cross-origin requests
+
+### Database
+- **Supabase PostgreSQL** - Hosted database
+- Tables: Products, DeliveryOptions, CartItems, Orders
+
+---
+
+## 📦 Project Structure
+
+```
+Ecommerce-Project-React/
+├── ecommerce-backend/          # Express backend
+│   ├── middleware/
+│   │   └── auth.js            # JWT verification
+│   ├── models/                # Sequelize models
+│   ├── routes/                # API routes
+│   ├── defaultData/           # Seed data
+│   ├── images/                # Product images
+│   └── server.js              # Entry point
+│
+├── ecommerce-project/          # React frontend
+│   ├── src/
+│   │   ├── components/        # Reusable components
+│   │   ├── config/            # Configuration files
+│   │   │   ├── supabase.js   # Supabase client
+│   │   │   └── axios.js      # Axios interceptors
+│   │   ├── contexts/          # React contexts
+│   │   │   └── AuthContext.jsx
+│   │   ├── pages/             # Page components
+│   │   │   ├── home/
+│   │   │   ├── auth/
+│   │   │   ├── checkout/
+│   │   │   └── orders/
+│   │   └── utils/             # Utility functions
+│   └── public/                # Static assets
+│
+└── docs/                      # Documentation
+    ├── DEPLOYMENT_GUIDE.md
+    ├── QUICK_DEPLOY.md
+    └── SECURITY_IMPLEMENTATION_COMPLETE.md
+```
+
+---
+
+## 🚀 Quick Start (Local Development)
+
+### Prerequisites
+- Node.js 18+ installed
+- PostgreSQL database on Supabase
+- Supabase Auth enabled
+
+### 1. Clone Repository
+```bash
+git clone https://github.com/YOUR_USERNAME/omnivo-ecommerce.git
+cd omnivo-ecommerce
+```
+
+### 2. Backend Setup
+```bash
+cd ecommerce-backend
+npm install
+
+# Create .env file
+cp .env.example .env
+
+# Edit .env with your Supabase credentials
+# Then start server
+npm run dev
+```
+
+Backend runs on `http://localhost:3000`
+
+### 3. Frontend Setup
+```bash
+cd ecommerce-project
+npm install
+
+# Start development server
+npm run dev
+```
+
+Frontend runs on `http://localhost:5173`
+
+### 4. Test
+- Browse products: http://localhost:5173
+- Signup: http://localhost:5173/signup
+- Login: http://localhost:5173/login
+
+---
+
+## 🌐 Deployment
+
+**See:** [`QUICK_DEPLOY.md`](./QUICK_DEPLOY.md) for step-by-step deployment guide.
+
+**Recommended Platforms:**
+- **Backend:** Railway (free tier)
+- **Frontend:** Vercel (free tier)
+- **Database:** Supabase (already set up)
+
+**Total Deployment Time:** ~15 minutes
+
+---
+
+## 🔒 Security Features
+
+✅ JWT token verification on all protected routes  
+✅ User ID extracted only from verified tokens  
+✅ Cart isolation per user  
+✅ Order isolation per user  
+✅ No trust in client-side data  
+✅ Database reset route disabled  
+✅ CORS configured  
+✅ SQL injection prevention (via Sequelize)  
+
+**See:** [`SECURITY_IMPLEMENTATION_COMPLETE.md`](./SECURITY_IMPLEMENTATION_COMPLETE.md) for full details.
+
+---
+
+## 📊 Database Schema
+
+### Tables
+1. **Products** - Product catalog (42 items)
+2. **DeliveryOptions** - Shipping options (3 options)
+3. **CartItems** - User shopping carts (with userId)
+4. **Orders** - Order history (with userId)
+
+### Key Fields
+- All prices stored in **paise** (100 paise = ₹1)
+- **userId** - Supabase Auth user ID
+- **orderTimeMs** - Unix timestamp
+- **products** - JSON array in orders
+
+---
+
+## 🧪 Testing
+
+### Run Tests
+```bash
+cd ecommerce-project
+npm test
+```
+
+### Security Tests
+```bash
+cd ecommerce-backend
+node test-security.js
+```
+
+**All 13 security tests passing ✅**
+
+---
+
+## 📝 API Endpoints
+
+### Public
+- `GET /api/products` - List products
+- `GET /api/products/:id` - Get product details
+- `GET /api/delivery-options` - List delivery options
+
+### Protected (Requires Authentication)
+- `GET /api/cart-items` - Get user's cart
+- `POST /api/cart-items` - Add to cart
+- `PUT /api/cart-items/:productId` - Update cart item
+- `DELETE /api/cart-items/:productId` - Remove from cart
+- `GET /api/payment-summary` - Get checkout summary
+- `GET /api/orders` - Get user's orders
+- `POST /api/orders` - Place order
+- `GET /api/orders/:orderId` - Get order details
+
+---
+
+## 🎯 Roadmap
+
+### Phase 1 - MVP (Complete ✅)
+- [x] Authentication
+- [x] Product browsing
+- [x] Shopping cart
+- [x] Checkout
+- [x] Orders & tracking
+- [x] Security implementation
+
+### Phase 2 - Essential Features (Next)
+- [ ] Payment gateway (Razorpay)
+- [ ] Individual product pages
+- [ ] Email notifications
+- [ ] Admin dashboard
+
+### Phase 3 - Enhancements
+- [ ] Product reviews & ratings
+- [ ] Wishlist
+- [ ] User profile management
+- [ ] Discount codes
+- [ ] Advanced search & filters
+
+### Phase 4 - Advanced
+- [ ] AI recommendations
+- [ ] Mobile app
+- [ ] Multi-language support
+- [ ] Analytics dashboard
+
+---
+
+## 👨‍💻 Author
+
+**Keshav Mali**  
+Email: malikeshav8767@gmail.com  
+GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+
+---
+
+## 📄 License
+
+This project is for educational purposes.
+
+---
+
+## 🙏 Acknowledgments
+
+- Supabase for authentication and database
+- React team for the amazing framework
+- Railway & Vercel for hosting platforms
+
+---
+
+## 📞 Support
+
+For issues or questions:
+1. Check the deployment guides in `/docs`
+2. Review security documentation
+3. Open an issue on GitHub
+
+---
+
+**Made with ❤️ in India** 🇮🇳

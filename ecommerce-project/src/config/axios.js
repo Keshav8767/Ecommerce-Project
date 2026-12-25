@@ -1,6 +1,11 @@
 import axios from 'axios';
 import { supabase } from './supabase';
 
+// Set base URL - use environment variable in production, empty string in development (proxy handles it)
+if (import.meta.env.VITE_API_URL) {
+  axios.defaults.baseURL = import.meta.env.VITE_API_URL;
+}
+
 // Add request interceptor to include auth token in all requests
 axios.interceptors.request.use(
   async (config) => {
