@@ -21,5 +21,12 @@ export const sequelize = new Sequelize({
       require: true,
       rejectUnauthorized: false
     }
+  },
+  // Force IPv4 connection
+  pool: {
+    max: 5,
+    min: 0,
+    acquire: 30000,
+    idle: 10000
   }
 });
