@@ -88,7 +88,7 @@ export function SignupPage({ cart }) {
                 <div className="auth-container">
                     <div className="auth-box">
                         <img 
-                            src="/public/Omnivo-svg.svg" 
+                            src="/Omnivo-svg.svg" 
                             alt="Omnivo" 
                             className="auth-logo"
                         />
