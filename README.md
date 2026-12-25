@@ -43,11 +43,9 @@ A full-stack e-commerce web application built for the Indian market using React,
 
 ---
 
-## 📸 Screenshots
+## 📸 Live Link
 
-<!-- Add your actual application screenshots here -->
-
-<!-- ![Homepage](./docs/screenshots/homepage.png) -->
+https://omnivo-frontend.vercel.app/
 
 ---
 
