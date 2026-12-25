@@ -58,7 +58,7 @@ export function SignupPage({ cart }) {
     if (success) {
         return (
             <>
-                <title>Signup Success — Omnivo</title>
+                <title>Signup Success</title>
                 <Header cart={cart} />
                 
                 <div className="auth-page">
@@ -88,7 +88,7 @@ export function SignupPage({ cart }) {
                 <div className="auth-container">
                     <div className="auth-box">
                         <img 
-                            src="/src/assets/images/icons/Omnivo-logo.svg" 
+                            src="/public/Omnivo-svg.svg" 
                             alt="Omnivo" 
                             className="auth-logo"
                         />
@@ -113,7 +113,7 @@ export function SignupPage({ cart }) {
                                     type="text"
                                     id="name"
                                     className="form-input"
-                                    placeholder="John Doe"
+                                    placeholder="Your Name"
                                     value={name}
                                     onChange={(e) => setName(e.target.value)}
                                     disabled={loading}

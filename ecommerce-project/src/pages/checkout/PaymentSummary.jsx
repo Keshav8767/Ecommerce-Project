@@ -6,6 +6,7 @@ export function PaymentSummary({ paymentSummary, loadCart }) {
     const navigate = useNavigate();
 
     const createOrder = async () => {
+        // userId is now taken from the Authorization token by backend
         await axios.post('/api/orders');
         await loadCart();
         navigate('/orders');

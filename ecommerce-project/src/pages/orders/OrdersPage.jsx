@@ -1,25 +1,30 @@
 import axios from 'axios';
 import { useState, useEffect } from 'react';
+import { useAuth } from '../../contexts/AuthContext';
 import { Header } from '../../components/Header';
 import './OrdersPage.css';
 import { OrdersGrid } from './OrdersGrid';
 
 export function OrdersPage({ cart, loadCart }) {
     const [orders, setOrders] = useState([]);
+    const { user } = useAuth();
 
     useEffect(() => {
         const fetchOrdersData = async () => {
-            const response = await axios.get('/api/orders?expand=products')
-            setOrders(response.data);
+            if (user) {
+                // userId is now taken from the Authorization token by backend
+                const response = await axios.get(`/api/orders?expand=products`);
+                setOrders(response.data);
+            }
         } 
         
         fetchOrdersData();
-    }, []);
+    }, [user]);
 
     return (
         <>
             <title>Orders</title>
-            <link rel="icon" type="image/svg+xml" href="orders-favicon.png" />
+            <link rel="icon" type="image/svg+xml" href="Omnivo-svg.svg" />
 
             <Header cart={cart} />
 

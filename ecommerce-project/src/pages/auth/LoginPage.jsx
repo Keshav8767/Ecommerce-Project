@@ -37,14 +37,14 @@ export function LoginPage({ cart }) {
 
     return (
         <>
-            <title>Login — Omnivo</title>
+            <title>Login</title>
             <Header cart={cart} />
             
             <div className="auth-page">
                 <div className="auth-container">
                     <div className="auth-box">
                         <img 
-                            src="/src/assets/images/icons/Omnivo-logo.svg" 
+                            src="/public/Omnivo-svg.svg" 
                             alt="Omnivo" 
                             className="auth-logo"
                         />

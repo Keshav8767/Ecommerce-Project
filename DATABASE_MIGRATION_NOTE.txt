@@ -1,0 +1,18 @@
+DATABASE SCHEMA CHANGE - Orders Table
+======================================
+
+CHANGE: Added 'userId' column to Orders table
+
+The Order model now includes:
+- userId (STRING, nullable) - Stores Supabase user ID
+
+This change will be automatically applied by Sequelize when you restart the backend server.
+
+WHAT HAPPENS:
+1. When you restart the backend (npm run dev in ecommerce-backend folder)
+2. Sequelize will detect the new column and add it to your PostgreSQL database
+3. Existing orders will have userId = NULL
+4. New orders will have the user's Supabase ID
+
+NO MANUAL DATABASE CHANGES NEEDED!
+Sequelize handles this automatically with sync().

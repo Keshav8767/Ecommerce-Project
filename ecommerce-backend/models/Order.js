@@ -7,6 +7,10 @@ export const Order = sequelize.define('Order', {
     defaultValue: DataTypes.UUIDV4,
     primaryKey: true
   },
+  userId: {
+    type: DataTypes.STRING,
+    allowNull: true  // Allow null for existing orders
+  },
   orderTimeMs: {
     type: DataTypes.BIGINT,
     allowNull: false

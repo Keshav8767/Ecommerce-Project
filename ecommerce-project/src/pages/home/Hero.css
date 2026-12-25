@@ -12,25 +12,23 @@
 .showcase { display: flex; flex-direction: column; align-items: center; gap: 16px; min-width: 0;
   background: radial-gradient(circle, rgba(255,166,43,0.28), transparent 65%); }
 .arch { position: relative; margin-top: 34px; width: min(260px, 100%); height: 280px;
-  border-radius: 130px 130px 20px 20px; background: #fff; display: grid; place-items: center;
+  border-radius: 130px 130px 20px 20px; background: #fff; display: grid; place-items: center; grid-template: 100% / 100%;
   color: #3B1C4A; font-size: 24px; font-weight: 800; text-decoration: none; }
 .arch::before { content: ""; position: absolute; bottom: 100%; left: 50%; width: 90px; height: 34px;
   transform: translateX(-50%); border: 6px solid #FFA62B; border-bottom: 0;
   border-radius: 50px 50px 0 0; }
 .arch img, .arch > span { animation: slide-in 0.5s ease-out; }
-.arch img { width: 78%; aspect-ratio: 1; object-fit: contain; }
+.arch img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit;
+  border: 6px solid #fff; box-sizing: border-box; }
 
 .showcase-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .showcase-tabs button { position: relative; overflow: hidden; min-height: 44px; padding: 0 14px;
   border: 1px solid rgba(255,255,255,0.35); border-radius: 22px; background: transparent;
   color: #fff; cursor: pointer; }
 .showcase-tabs .is-active { border-color: #FFA62B; }
-.progress { position: absolute; left: 0; bottom: 0; height: 3px; width: 100%; background: #FFA62B;
-  transform-origin: left; animation: fill 4s linear; }
 .hero a:focus-visible, .hero button:focus-visible { outline: 3px solid #FFA62B; outline-offset: 3px; }
 
 @keyframes draw { from { stroke-dashoffset: 1; } }
-@keyframes fill { from { transform: scaleX(0); } }
 @keyframes slide-in { from { opacity: 0; transform: translateX(30px); } }
 
 @media (max-width: 768px) { .hero-inner { grid-template-columns: 1fr; } }

@@ -1,4 +1,6 @@
 import axios from "axios";
+import { useNavigate } from "react-router";
+import { useAuth } from "../../contexts/AuthContext";
 import { formatMoney } from "../../utils/money";
 import { useState } from "react";
 import CheckmarkIcon from '../../assets/images/icons/checkmark.png';
@@ -6,19 +8,34 @@ import CheckmarkIcon from '../../assets/images/icons/checkmark.png';
 export function Product({ product, loadCart }) {
     const [quantity, setQuantity] = useState(1);
     const [showAddedMessage, setShowAddedMessage] = useState(false);
+    const { user } = useAuth();
+    const navigate = useNavigate();
 
     const addToCart = async () => {
-        await axios.post('/api/cart-items', {
-            productId: product.id,
-            quantity: quantity
-        });
-        await loadCart();
+        // Require login to add to cart
+        if (!user) {
+            navigate('/login');
+            return;
+        }
 
-        setShowAddedMessage(true);
+        try {
+            await axios.post('/api/cart-items', {
+                productId: product.id,
+                quantity: quantity
+            });
+            await loadCart();
 
-        setTimeout(() => {
-            setShowAddedMessage(false);
-        }, 2000);
+            setShowAddedMessage(true);
+
+            setTimeout(() => {
+                setShowAddedMessage(false);
+            }, 2000);
+        } catch (error) {
+            if (error.response?.status === 401) {
+                // Token expired, redirect to login
+                navigate('/login');
+            }
+        }
     };
 
     const selectQuantity = (event) => {

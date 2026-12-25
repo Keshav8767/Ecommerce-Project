@@ -1,7 +1,9 @@
 import { useState, useEffect } from 'react'
 import { Routes, Route } from 'react-router'
+import './config/axios'; // Configure axios interceptors
 import axios from 'axios';
 import { AuthProvider } from './contexts/AuthContext';
+import { ProtectedRoute } from './components/ProtectedRoute';
 import { HomePage } from './pages/home/HomePage'
 import { CheckoutPage } from './pages/checkout/CheckoutPage'
 import { OrdersPage } from './pages/orders/OrdersPage'
@@ -30,9 +32,21 @@ function App() {
     <AuthProvider>
       <Routes>
         <Route path="/" element={<HomePage cart={cart} loadCart={loadCart} />}></Route>
-        <Route path="checkout" element={<CheckoutPage cart={cart} loadCart={loadCart} />}></Route>
-        <Route path="orders" element={<OrdersPage cart={cart} loadCart={loadCart} />}></Route>
-        <Route path="tracking/:orderId/:productId" element={<TrackingPage cart={cart} />}></Route>
+        <Route path="checkout" element={
+          <ProtectedRoute>
+            <CheckoutPage cart={cart} loadCart={loadCart} />
+          </ProtectedRoute>
+        }></Route>
+        <Route path="orders" element={
+          <ProtectedRoute>
+            <OrdersPage cart={cart} loadCart={loadCart} />
+          </ProtectedRoute>
+        }></Route>
+        <Route path="tracking/:orderId/:productId" element={
+          <ProtectedRoute>
+            <TrackingPage cart={cart} />
+          </ProtectedRoute>
+        }></Route>
         <Route path="login" element={<LoginPage cart={cart} />}></Route>
         <Route path="signup" element={<SignupPage cart={cart} />}></Route>
         <Route path="*" element={<NotFoundPage cart={cart} />}></Route>

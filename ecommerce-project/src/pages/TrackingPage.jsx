@@ -42,7 +42,7 @@ export function TrackingPage({ cart }) {
     return (
         <>
             <title>Tracking</title>
-            <link rel="icon" type="image/svg+xml" href="tracking-favicon.png" />
+            <link rel="icon" type="image/svg+xml" href="Omnivo-svg.svg" />
 
             <Header cart={cart} />
 

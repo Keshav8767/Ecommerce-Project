@@ -5,7 +5,7 @@ export function NotFoundPage({ cart }) {
   return (
     <>
       <title>404 Page Not Found</title>
-      <link rel="icon" type="image/svg+xml" href="home-favicon.png" />
+      <link rel="icon" type="image/svg+xml" href="Omnivo-svg.svg" />
 
       <Header cart={cart} />
 

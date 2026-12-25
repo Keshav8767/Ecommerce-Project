@@ -25,8 +25,8 @@ export function HomePage({ cart, loadCart }) {
 
     return (
         <>
-            <title>Omnivo — Everything you love, in one place</title>
-            <link rel="icon" type="image/svg+xml" href="home-favicon.png" />
+            <title>Omnivo</title>
+            <link rel="icon" type="image/svg+xml" href="Omnivo-svg.svg" />
 
             <Header cart={cart} />
 

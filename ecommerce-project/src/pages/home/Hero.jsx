@@ -4,8 +4,7 @@ import "./Hero.css";
 
 const P = "/images/products/";
 const SLIDES = [
-  // Add your electronics image path here, e.g. P + "headphones.jpg"
-  { name: "Electronics", term: "electronics", image: null },
+  { name: "Electronics", term: "electronics", image: P + "2-slot-toaster-white.jpg" },
   { name: "Fashion", term: "fashion", image: P + "adults-plain-cotton-tshirt-2-pack-teal.jpg" },
   { name: "Home & Kitchen", term: "home", image: P + "elegant-white-dinner-plate-set.jpg" },
   { name: "Sports & Fitness", term: "sports", image: P + "intermediate-composite-basketball.jpg" },
@@ -13,12 +12,12 @@ const SLIDES = [
 
 export default function Hero() {
   const [active, setActive] = useState(0);
-  const [paused, setPaused] = useState(
+  const [reducedMotion] = useState(
     () => window.matchMedia("(prefers-reduced-motion: reduce)").matches
   );
   const [held, setHeld] = useState(false); // mouse or keyboard is on the showcase
   const slide = SLIDES[active];
-  const running = !paused && !held;
+  const running = !reducedMotion && !held;
 
   useEffect(() => {
     if (!running) return;
@@ -69,12 +68,8 @@ export default function Hero() {
                 onClick={() => setActive(i)}
               >
                 {s.name}
-                {i === active && running && <span className="progress" />}
               </button>
             ))}
-            <button type="button" onClick={() => setPaused(!paused)}>
-              {paused ? "Play" : "Pause"}
-            </button>
           </div>
         </div>
       </div>
