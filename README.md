@@ -123,10 +123,6 @@ npm run dev
 
 Frontend: `http://localhost:5173`
 
-### 4. Open the Application
-
-Visit [http://localhost:5173](http://localhost:5173) in your browser.
-
 ---
 
 ## 🔌 API Endpoints
@@ -157,8 +153,6 @@ Visit [http://localhost:5173](http://localhost:5173) in your browser.
 - Backend-controlled authorization.
 - Sequelize ORM for database operations.
 
-See [Security Documentation](./docs/SECURITY_IMPLEMENTATION_COMPLETE.md).
-
 ---
 
 ## 🌐 Deployment
@@ -166,10 +160,8 @@ See [Security Documentation](./docs/SECURITY_IMPLEMENTATION_COMPLETE.md).
 | Component | Platform |
 |---|---|
 | Frontend | Vercel |
-| Backend | Railway |
+| Backend | Render |
 | Database & Authentication | Supabase |
-
-See the [Deployment Guide](./docs/DEPLOYMENT_GUIDE.md).
 
 ---
 
